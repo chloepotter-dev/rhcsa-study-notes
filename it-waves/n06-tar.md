@@ -42,7 +42,7 @@
   Table names are BLANKS. Swap in real names before pressing Enter.
 - A failed tar create can still leave an empty archive behind
   -> remove it with rm
-- Before enter, ask: does every world name something real?
+- Before enter, ask: does every word name something real?
 
 ## Real world (VFX)
 - Studios use tar to achieve finished shots/projects before moving
